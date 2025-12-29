@@ -1,0 +1,38 @@
+@import "../../vars.css";
+
+.container {
+  position: relative;
+  background-color: var(--color-section);
+  border-radius: 15px;
+  padding: 30px;
+  margin-top: 50px;
+  z-index: 1;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+
+.content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  
+}
+
+.description {
+  font-size: clamp(18px, 4vw, 25px);
+  color: var(--color-text);
+}
+
+@media screen and (max-width: 830px) {
+  .container {
+    background-color: transparent;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .content {
+    flex-direction: column;
+  }
+
+}

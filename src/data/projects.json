@@ -1,0 +1,15 @@
+[
+    {
+      "title": "CNN Image Forgery Detection",
+      "imageSrc": "/assets/projects/project.png",
+      "description": "A small ensemble of high performance (95% accuracy) Convolutional Neural Networks (CNNS) trained to detect various types of AI-based image forgery and generation. We also used GradCam to analyze the last convolution layer to support the conclusion that a single model is not sufficient to detect ALL types of AI generated images due to non-related noise artifacts present across generation techniques.",
+      "skills": ["Python", "PyTorch", "Matplotlib"],
+      "source": "https://colab.research.google.com/drive/1I_GnrKPcAP16K-S7gXuD0zPbM5EsOWGq?usp=sharing"
+    },
+    {
+      "title": "Personal Website",
+      "imageSrc": "/assets/projects/project.png",
+      "description": "The very website that you are looking at right now! There's a more detailed description in the blog section but as a summary, I've used this website as a chance to familiarize myself with front end concepts and workflows so that I can work alongside them more efficiently and productively.",
+      "skills": ["React", "TypeScript", "HTML", "CSS"]
+    }
+  ]

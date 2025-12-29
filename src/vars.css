@@ -1,0 +1,11 @@
+:root {
+    --color-text: #fafafa;
+    --color-primary: #929292;
+    --color-secondary: #3e3e3e;
+    --color-dark: #171717;
+    --color-bg: #0a0a0a;
+    --color-section: rgba(23, 23, 23, 0.85);
+    --color-link: #426bff;
+    --font-roboto: "Roboto";
+  }
+  
