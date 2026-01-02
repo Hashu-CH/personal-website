@@ -10,7 +10,7 @@ export const About = () => {
             of Washington. My interests lie in data-based decision-making and its application to human user-interface 
             technologies and autonomous systems. <br></br>
             
-            In my free time, I like playing climbing, volleyball, playing guitar, and watching live band performances on Youtube that I'm too lazy to go to.
+            In my free time, I like climbing, volleyball, playing guitar, and watching live band performances on Youtube that I'm too lazy to go to.
         </p>
       </div>
     </section>
